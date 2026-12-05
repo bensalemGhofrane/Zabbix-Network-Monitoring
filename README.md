@@ -69,11 +69,6 @@ La documentation complète du projet est organisée en huit parties :
 7. [Tests et validation](docs/07-Tests-et-Validation.md)
 8. [Conclusion et perspectives](docs/08-Conclusion-et-Perspectives.md)
 
-## 7. Conclusion
-
-Ce projet a permis de mettre en pratique les connaissances acquises dans le domaine de l'administration des systèmes et de la supervision réseau.
-
-La solution Zabbix constitue un outil flexible et performant permettant d'améliorer la visibilité sur l'état des infrastructures informatiques, de faciliter la détection des incidents et de contribuer à la disponibilité des services réseau.
 
 ## Aperçu du projet
 
