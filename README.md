@@ -74,3 +74,10 @@ La documentation complète du projet est organisée en huit parties :
 Ce projet a permis de mettre en pratique les connaissances acquises dans le domaine de l'administration des systèmes et de la supervision réseau.
 
 La solution Zabbix constitue un outil flexible et performant permettant d'améliorer la visibilité sur l'état des infrastructures informatiques, de faciliter la détection des incidents et de contribuer à la disponibilité des services réseau.
+
+## Aperçu du projet
+
+Ce dépôt présente les différentes étapes de mise en place
+d'un système de supervision réseau avec Zabbix :
+de l'installation et la configuration jusqu'au suivi des
+équipements, à la surveillance des ressources et aux alertes.
