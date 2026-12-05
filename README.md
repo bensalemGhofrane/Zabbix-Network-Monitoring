@@ -81,3 +81,14 @@ Ce dépôt présente les différentes étapes de mise en place
 d'un système de supervision réseau avec Zabbix :
 de l'installation et la configuration jusqu'au suivi des
 équipements, à la surveillance des ressources et aux alertes.
+
+## Compétences développées
+
+- Installation et configuration de Zabbix.
+- Administration d'un serveur Ubuntu.
+- Gestion d'une base de données MariaDB.
+- Configuration et déploiement de Zabbix Agent.
+- Supervision des ressources système.
+- Collecte et analyse des métriques.
+- Détection des anomalies et gestion des alertes.
+- Administration et surveillance des infrastructures réseau.
