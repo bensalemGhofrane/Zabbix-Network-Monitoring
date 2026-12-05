@@ -87,3 +87,8 @@ de l'installation et la configuration jusqu'au suivi des
 - Collecte et analyse des métriques.
 - Détection des anomalies et gestion des alertes.
 - Administration et surveillance des infrastructures réseau.
+
+## Contexte du projet
+
+Projet académique réalisé dans le cadre du Master
+Systèmes, Réseaux et Cloud Computing à la Faculté des Sciences de Sfax, Tunisie.
