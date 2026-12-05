@@ -1,0 +1,31 @@
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers d'éditeurs
+.vscode/
+.idea/
+
+# Fichiers de sauvegarde
+*~
+*.swp
+*.swo
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+
+# Fichiers de virtualisation volumineux
+*.vmdk
+*.vdi
+*.vbox
+*.ova
+*.ovf
